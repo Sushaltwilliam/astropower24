@@ -1,0 +1,33 @@
+# Files EAS Build does NOT upload. When this file exists, EAS uses it instead of .gitignore.
+# google-services.json is intentionally NOT listed: it stays out of git (root .gitignore)
+# but must be uploaded so the Android build includes Firebase push notifications.
+
+# dependencies
+node_modules/
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+# generated native folders (EAS regenerates them)
+/ios
+/android
+.kotlin/
+# signing keys and secrets
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*service-account*.json
+.env*.local
+# misc
+*.orig.*
+.metro-health-check*
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.tsbuildinfo
+.DS_Store
+example

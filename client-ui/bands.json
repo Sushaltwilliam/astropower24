@@ -1,0 +1,626 @@
+{
+ "01-sign-in": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "02-register-customer": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "03-register-astrologer": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#e5e1ea",
+   "#c1c1c3",
+   "#c2c1c4",
+   "#f7f5fa",
+   "#f8f4f6"
+  ]
+ },
+ "04-otp": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "05-admin-sign-in": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee6",
+   "#cfbee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "10-home": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#dccfcc",
+   "#c5bebb",
+   "#cdc7d2",
+   "#eae2ec",
+   "#ede7e8"
+  ]
+ },
+ "11-experts": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#e6deec",
+   "#e8e0ee",
+   "#e5dbe5",
+   "#dbc6ae",
+   "#cdaf82"
+  ]
+ },
+ "12-expert-profile": {
+  "top": [
+   "#f2d194",
+   "#f2d092",
+   "#f2d39c",
+   "#f3dfbe",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#f6f3f9",
+   "#f4f1f8",
+   "#f6f2fa",
+   "#f5f2f7",
+   "#f8f6f7"
+  ]
+ },
+ "13-live-chat": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "14-voice-call": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#291440",
+   "#2c1448",
+   "#2c1447",
+   "#28143e",
+   "#1e1322"
+  ]
+ },
+ "15-session-summary": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee6",
+   "#cfbee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "16-wallet": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#e1d6e0",
+   "#c6c0cb",
+   "#e4dce9",
+   "#eae2ec",
+   "#ede7e8"
+  ]
+ },
+ "17-chats": {
+  "top": [
+   "#f2d194",
+   "#f2d092",
+   "#f2d39c",
+   "#f3dfbe",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d8",
+   "#c5b4d7",
+   "#cabcd7",
+   "#ded3d9"
+  ]
+ },
+ "18-me": {
+  "top": [
+   "#f2d194",
+   "#f2d092",
+   "#f2d39c",
+   "#f3dfbe",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d8",
+   "#c5b4d7",
+   "#cabcd7",
+   "#ded3d9"
+  ]
+ },
+ "19-birth-details": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "20-support": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "21-kundli": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d2c3e4",
+   "#ccbce4",
+   "#cebde4",
+   "#d4c5e4",
+   "#e6dce3"
+  ]
+ },
+ "22-legal": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#eee7f7",
+   "#f4ecfd",
+   "#f4ecfd",
+   "#f5effc",
+   "#f6f1f3"
+  ]
+ },
+ "30-astro-today": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d7",
+   "#c4b4d7",
+   "#cbbcd7",
+   "#ded3d9"
+  ]
+ },
+ "31-astro-request": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d7",
+   "#c4b4d7",
+   "#cbbcd7",
+   "#ded3d9"
+  ]
+ },
+ "32-astro-chat": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "33-astro-sessions": {
+  "top": [
+   "#f2d194",
+   "#f2d092",
+   "#f2d39c",
+   "#f3dfbe",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d8",
+   "#c5b4d7",
+   "#cabcd7",
+   "#ded3d9"
+  ]
+ },
+ "34-astro-earnings": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d7",
+   "#c4b4d7",
+   "#cbbcd7",
+   "#ded3d9"
+  ]
+ },
+ "35-astro-profile": {
+  "top": [
+   "#f2d194",
+   "#f2d092",
+   "#f2d39c",
+   "#f3dfbe",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d8",
+   "#c5b4d7",
+   "#cabcd7",
+   "#ded3d9"
+  ]
+ },
+ "36-astro-pending": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d7",
+   "#c4b4d7",
+   "#cbbcd7",
+   "#ded3d9"
+  ]
+ },
+ "37-astro-public": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#e7e0f0",
+   "#f4e9f9",
+   "#f4edfe",
+   "#f5effc",
+   "#f6f1f4"
+  ]
+ },
+ "38-astro-rates": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "39-astro-kyc": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "40-astro-bank": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee5",
+   "#cebee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ },
+ "50-admin-overview": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d7",
+   "#c4b4d7",
+   "#cbbcd7",
+   "#ded3d9"
+  ]
+ },
+ "51-admin-experts": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#eae4ec",
+   "#edeaee",
+   "#efecef",
+   "#d6c6b9",
+   "#d6c5b3"
+  ]
+ },
+ "52-admin-sessions": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d7",
+   "#c4b4d7",
+   "#cbbcd7",
+   "#ded3d9"
+  ]
+ },
+ "53-admin-users": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d7",
+   "#c4b4d7",
+   "#cbbcd7",
+   "#ded3d9"
+  ]
+ },
+ "54-admin-finance": {
+  "top": [
+   "#f2d194",
+   "#f2d092",
+   "#f2d39c",
+   "#f3dfbe",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#ccbcda",
+   "#c4b4d8",
+   "#c5b4d7",
+   "#cabcd7",
+   "#ded3d9"
+  ]
+ },
+ "55-admin-support": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#e2d3cb",
+   "#dbc4aa",
+   "#d4bca2",
+   "#ceb69c",
+   "#dbcbbc"
+  ]
+ },
+ "56-admin-settings": {
+  "top": [
+   "#f2d194",
+   "#f3d092",
+   "#f3d39c",
+   "#f3dfbf",
+   "#f3eade"
+  ],
+  "bottom": [
+   "#e9e4ec",
+   "#efecef",
+   "#efecef",
+   "#efedee",
+   "#eeeaea"
+  ]
+ },
+ "57-admin-user": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#cfc0de",
+   "#c8b9dc",
+   "#c8b9dc",
+   "#cfc0dc",
+   "#e1d7dd"
+  ]
+ },
+ "58-admin-expert": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#ccbddb",
+   "#c5b5d8",
+   "#c5b5d8",
+   "#cbbcd8",
+   "#dfd4da"
+  ]
+ },
+ "59-admin-activity": {
+  "top": [
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea",
+   "#f8f2ea"
+  ],
+  "bottom": [
+   "#d3c4e5",
+   "#cebee6",
+   "#cfbee5",
+   "#d5c6e5",
+   "#e6dce4"
+  ]
+ }
+}

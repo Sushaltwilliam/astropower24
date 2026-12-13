@@ -1,0 +1,31 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.astropower24.callservice'
+version = '0.1.0'
+
+android {
+  namespace "com.astropower24.callservice"
+  defaultConfig {
+    versionCode 1
+    versionName "0.1.0"
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+
+dependencies {
+  // Incoming calls arrive as FCM data messages. The messaging service extends expo-notifications' own
+  // service, so every other notification still goes to expo-notifications unchanged. The app already
+  // includes both libraries, so they are only needed to compile this module.
+  if (findProject(':expo-notifications') != null) {
+    compileOnly project(':expo-notifications') // built from source
+  } else {
+    def pkg = new groovy.json.JsonSlurper().parse(file('../../../node_modules/expo-notifications/package.json'))
+    compileOnly "host.exp.exponent:expo.modules.notifications:${pkg.version}" // Expo's prebuilt copy
+  }
+  compileOnly 'com.google.firebase:firebase-messaging:25.0.1'
+}

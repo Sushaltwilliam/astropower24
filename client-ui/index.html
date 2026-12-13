@@ -1,0 +1,288 @@
+<title>AstroPower24 App Screens</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* Layout: a printed brand book — logo masthead, then one chapter per app, each a gallery of device frames. */
+:root {
+  --bg: #F7F2EA;
+  --surface: #FFFDF9;
+  --ink: #221A1E;
+  --muted: #6E6266;
+  --line: rgba(80, 40, 50, 0.14);
+  --maroon: #920A11;
+  --gold: #A9771F;
+  --royal: #3A1670;
+  --chip: rgba(58, 22, 112, 0.08);
+  --frame: #1B1418;
+  --shadow: 0 18px 40px -18px rgba(60, 20, 30, 0.35);
+  --display: "Marcellus", "Cormorant Garamond", Georgia, serif;
+  --body: "Figtree", -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17111A; --surface: #221A26; --ink: #F3ECE4; --muted: #B6A9B2; --line: rgba(255, 240, 230, 0.12);
+    --maroon: #E86A6F; --gold: #E2B65C; --royal: #B79AF0; --chip: rgba(183, 154, 240, 0.14); --frame: #000;
+    --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.8); color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #17111A; --surface: #221A26; --ink: #F3ECE4; --muted: #B6A9B2; --line: rgba(255, 240, 230, 0.12);
+  --maroon: #E86A6F; --gold: #E2B65C; --royal: #B79AF0; --chip: rgba(183, 154, 240, 0.14); --frame: #000;
+  --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.8); color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55; }
+.wrap { max-width: 1240px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+header.mast { padding-block: 56px 36px; display: grid; gap: 28px; justify-items: center; text-align: center; }
+.logo { width: min(320px, 70vw); height: auto; }
+:root[data-theme="dark"] .logo { background: #FFFDF9; border-radius: 18px; padding: 10px 18px; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .logo { background: #FFFDF9; border-radius: 18px; padding: 10px 18px; } }
+h1 { font-family: var(--display); font-weight: 400; font-size: clamp(34px, 5vw, 52px); line-height: 1.08; margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+.lede { color: var(--muted); max-width: 62ch; margin: 0; font-size: 17px; text-wrap: pretty; }
+.facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.facts li { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 13px; font-weight: 500; }
+.facts b { color: var(--maroon); font-variant-numeric: tabular-nums; }
+
+nav.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-block: 1px solid var(--line); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+nav.bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-block: 10px; flex-wrap: wrap; }
+.jump { display: flex; gap: 4px; flex-wrap: wrap; }
+.jump a { color: var(--ink); text-decoration: none; font-weight: 500; font-size: 14px; padding: 6px 12px; border-radius: 999px; }
+.jump a:hover, .jump a:focus-visible { background: var(--chip); outline: none; }
+.seg { display: inline-flex; background: var(--chip); border-radius: 999px; padding: 3px; }
+.seg button { font: inherit; font-size: 14px; font-weight: 600; border: 0; background: transparent; color: var(--muted); padding: 7px 16px; border-radius: 999px; cursor: pointer; }
+.seg button[aria-pressed="true"] { background: var(--royal); color: #fff; }
+:root[data-theme="dark"] .seg button[aria-pressed="true"] { color: #17111A; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .seg button[aria-pressed="true"] { color: #17111A; } }
+.seg button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+section.app { padding-block: 56px 8px; scroll-margin-top: 70px; }
+.app-head { display: grid; gap: 6px; margin-bottom: 28px; max-width: 70ch; }
+.eyebrow { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); font-weight: 700; }
+h2 { font-family: var(--display); font-weight: 400; font-size: clamp(28px, 3.6vw, 38px); margin: 0; line-height: 1.15; }
+.app-head p { margin: 0; color: var(--muted); }
+
+.grid { display: grid; gap: 34px 26px; }
+.grid.phone { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+.grid.web { grid-template-columns: repeat(auto-fill, minmax(min(520px, 100%), 1fr)); }
+figure { margin: 0; display: grid; gap: 12px; align-content: start; min-width: 0; }
+.shot { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; text-align: left; }
+.shot:focus-visible { outline: 3px solid var(--gold); outline-offset: 6px; border-radius: 30px; }
+.device { background: var(--frame); border-radius: 30px; padding: 7px; box-shadow: var(--shadow); transition: transform .25s ease; }
+.device img { display: block; width: 100%; height: auto; border-radius: 23px; aspect-ratio: 440 / 868; object-fit: cover; }
+.browser { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); transition: transform .25s ease; }
+.browser .chrome { display: flex; align-items: center; gap: 6px; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+.browser .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--line); }
+.browser .url { margin-left: 10px; flex: 1; min-width: 0; font-size: 12px; color: var(--muted); background: var(--chip); border-radius: 6px; padding: 3px 10px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.browser img { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800; object-fit: cover; }
+.shot:hover .device, .shot:hover .browser { transform: translateY(-3px); }
+figcaption { display: grid; gap: 3px; }
+figcaption strong { font-weight: 600; font-size: 15px; }
+figcaption span { color: var(--muted); font-size: 13.5px; line-height: 1.45; }
+.num { color: var(--gold); font-variant-numeric: tabular-nums; font-weight: 600; margin-right: 6px; }
+
+footer { padding-block: 64px 48px; color: var(--muted); font-size: 13px; text-align: center; display: grid; gap: 6px; }
+
+.lightbox { position: fixed; inset: 0; z-index: 20; background: rgba(15, 8, 12, 0.88); display: grid; grid-template-rows: 1fr auto; gap: 12px;
+  padding: calc(16px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(16px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.lightbox img { max-width: 100%; max-height: 100%; margin: auto; object-fit: contain; border-radius: 14px; min-height: 0; }
+.lb-stage { min-height: 0; display: flex; }
+.lb-bar { display: flex; align-items: center; justify-content: center; gap: 14px; color: #F3ECE4; text-align: center; flex-wrap: wrap; }
+.lb-bar button { font: inherit; font-weight: 600; background: rgba(255, 255, 255, 0.14); color: #fff; border: 0; border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+.lb-bar button:focus-visible { outline: 2px solid #E2B65C; }
+.lb-title { min-width: 0; flex: 1 1 260px; max-width: 520px; }
+
+@media (prefers-reduced-motion: reduce) { .device, .browser { transition: none; } }
+@media (max-width: 520px) { .grid.phone { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 14px; } .device { border-radius: 22px; padding: 5px; } .device img { border-radius: 17px; } }
+@media print {
+  nav.bar, .lightbox { display: none !important; }
+  body { background: #fff; }
+  section.app { break-before: page; padding-block: 0; }
+  .grid.phone { grid-template-columns: repeat(4, 1fr); gap: 18px; }
+  .grid.web { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  figure { break-inside: avoid; }
+  .device, .browser { box-shadow: none; }
+  [data-view] { display: grid !important; }
+  .print-sub { display: block !important; }
+}
+.print-sub { display: none; font-family: var(--display); font-size: 22px; margin: 22px 0 12px; }
+</style>
+
+<header class="mast wrap">
+  <img class="logo" src="logo.png" alt="AstroPower24 — Decoding karma, aligning destiny" width="636" height="372">
+  <h1>App screens for review</h1>
+  <p class="lede">Every screen of the AstroPower24 customer app, astrologer app and master admin, shown on a phone and in a web browser. The same app runs on Android, iPhone and the web; on a computer each app gets a sidebar and a wider, multi-column layout. The screens show sample customers, astrologers and sessions.</p>
+  <ul class="facts">
+    <li><b>39</b> screens</li>
+    <li><b>3</b> apps: customer, astrologer, admin</li>
+    <li>Android · iPhone · Web</li>
+    <li>UI version 1.0 · 27 Oct 2026</li>
+  </ul>
+</header>
+
+<nav class="bar" aria-label="Sections">
+  <div class="wrap">
+    <div class="jump">
+      <a href="#onboarding">Sign-in</a>
+      <a href="#customer">Customer app</a>
+      <a href="#astrologer">Astrologer app</a>
+      <a href="#admin">Master admin</a>
+    </div>
+    <div class="seg" role="group" aria-label="Screen size">
+      <button type="button" id="view-phone" aria-pressed="true" data-set="phone">Phone</button>
+      <button type="button" id="view-web" aria-pressed="false" data-set="web">Web</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="sections"></main>
+
+<footer class="wrap">
+  <div>AstroPower24 · Decoding karma, aligning destiny</div>
+  <div>Prepared for client review. Tap any screen to see it full size.</div>
+</footer>
+
+<div class="lightbox" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lb-name">
+  <div class="lb-stage"><img id="lb-img" alt=""></div>
+  <div class="lb-bar">
+    <button type="button" id="lb-prev" aria-label="Previous screen">‹ Prev</button>
+    <div class="lb-title"><strong id="lb-name"></strong><br><span id="lb-desc" style="opacity:.75;font-size:13.5px"></span></div>
+    <button type="button" id="lb-next" aria-label="Next screen">Next ›</button>
+    <button type="button" id="lb-close">Close</button>
+  </div>
+</div>
+
+<script>
+const APPS = [
+  { id: 'onboarding', eyebrow: 'Everyone', title: 'Sign-in and onboarding',
+    intro: 'One entrance for customers and astrologers, with a one-time code instead of passwords. The operations team has its own sign-in.',
+    screens: [
+      ['01-sign-in', 'Sign in', 'Customers and astrologers sign in with a mobile number or email.', '/login'],
+      ['02-register-customer', 'Register as a customer', 'Name and mobile number. Birth details are asked next.', '/login'],
+      ['03-register-astrologer', 'Register as an astrologer', 'Every field is required: name, mobile, experience, specialities, languages and a short bio. Then KYC and admin approval.', '/login'],
+      ['04-otp', 'One-time code', 'A six-digit code sent by SMS or email.', '/login'],
+      ['05-admin-sign-in', 'Admin sign-in', 'Email and password login for the operations team.', '/admin-login'],
+    ] },
+  { id: 'customer', eyebrow: 'For seekers', title: 'Customer app',
+    intro: 'Find a verified astrologer, chat or call, and pay only for the minutes used from a prepaid wallet.',
+    screens: [
+      ['10-home', 'Home', 'Wallet balance, a shortcut back to a live session, quick actions, experts online now and top rated.', '/'],
+      ['11-experts', 'Find an expert', 'Search, filter by speciality or online status, and sort by popularity, rating, price or experience.', '/astrologers'],
+      ['12-expert-profile', 'Expert profile', 'Rating, experience, minutes served, languages, reviews and per-minute rates for call and chat.', '/astrologer/2'],
+      ['13-live-chat', 'Live chat', 'Real-time chat with a running timer, the rate and the balance left. End at any time.', '/consult/9'],
+      ['14-voice-call', 'Voice call', 'Private, number-masked call with mute, speaker and keypad.', '/consult/11'],
+      ['15-session-summary', 'Session summary', 'Minutes billed, amount charged, the full chat, a star rating and a way to report an issue.', '/consult/1'],
+      ['16-wallet', 'Wallet', 'Recharge packs with GST shown up front. Pays by UPI, card or netbanking through Razorpay.', '/wallet'],
+      ['17-chats', 'Chats and calls', 'Every live and past consultation with its length and cost.', '/history'],
+      ['18-me', 'Account', 'Birth details, wallet, history, help, privacy and sign out.', '/profile'],
+      ['19-birth-details', 'Birth details', 'Date, time and place of birth that the astrologer reads the chart from.', '/birth-details'],
+      ['20-support', 'Help and support', 'Raise a ticket and see the team’s replies.', '/support'],
+      ['21-kundli', 'Your Kundli', 'Vedic sun sign, element and ruling planet from the birth details, with Vedic astrologers for a full reading.', '/kundli'],
+      ['22-legal', 'Privacy and terms', 'What is collected, who can see it, and the terms for customers and astrologers.', '/legal'],
+    ] },
+  { id: 'astrologer', eyebrow: 'For experts', title: 'Astrologer app',
+    intro: 'Go online, accept consultations, see earnings as they happen and withdraw to a bank account.',
+    screens: [
+      ['30-astro-today', 'Today', 'Online switch, earnings at a glance and the live session.', '/astro'],
+      ['31-astro-request', 'Incoming request', 'Who is asking, chat or call, the rate and their birth details. Accept or decline.', '/astro'],
+      ['32-astro-chat', 'Chat with a customer', 'The customer’s birth details stay pinned above the conversation.', '/consult/9'],
+      ['33-astro-sessions', 'Sessions', 'Every consultation with its status, minutes and earnings.', '/astro/history'],
+      ['34-astro-earnings', 'Earnings and payouts', 'Available balance, payout history and a withdrawal request (minimum Rs 100).', '/astro/earnings'],
+      ['35-astro-profile', 'Profile', 'One menu for the public profile, rates, ID verification, bank account, help and terms.', '/astro/profile'],
+      ['37-astro-public', 'Public profile', 'Name, photo, experience, specialities, languages and bio, with every required field checked.', '/astro-edit/public'],
+      ['38-astro-rates', 'Consultation rates', 'Per-minute chat and call rates, with an example of what a customer pays.', '/astro-edit/rates'],
+      ['39-astro-kyc', 'Identity verification', 'ID type, ID number and a photo or PDF of the ID, kept private for the verification team.', '/astro-edit/kyc'],
+      ['40-astro-bank', 'Bank account', 'Account number entered twice and IFSC checked before payouts.', '/astro-edit/bank'],
+      ['36-astro-pending', 'Awaiting approval', 'What a newly registered astrologer completes before going live.', '/astro'],
+    ] },
+  { id: 'admin', eyebrow: 'For the operations team', title: 'Master admin',
+    intro: 'Run the marketplace: approve experts, watch live sessions, set commission and pricing, pay astrologers and answer tickets.',
+    screens: [
+      ['50-admin-overview', 'Operations overview', 'Live sessions, experts online, pending approvals, sales, commission, recharges and what needs attention.', '/admin'],
+      ['51-admin-experts', 'Experts and approvals', 'Approve or reject new astrologers, view their ID and bank details, and set per-minute rates.', '/admin/astrologers'],
+      ['52-admin-sessions', 'Sessions', 'Watch live sessions, read chats, force-end a session and refund ended ones.', '/admin/sessions'],
+      ['53-admin-users', 'Users', 'Search customers by name, phone or email and see wallet balances.', '/admin/users'],
+      ['54-admin-finance', 'Finance', 'Sales, commission and recharges for the week, payouts due, and payout approvals and history.', '/admin/finance'],
+      ['55-admin-support', 'Support tickets', 'Reply to and resolve tickets from customers and astrologers.', '/admin/support'],
+      ['56-admin-settings', 'Settings', 'Commission, GST, wallet packs, welcome bonus, consultation rules, astrologer sign-ups, support contacts and admin password.', '/admin/settings'],
+      ['57-admin-user', 'Customer details', 'Birth details, wallet balance and adjustments, consultations, transactions and account blocking.', '/admin-user/8'],
+      ['58-admin-expert', 'Expert details', 'Status actions, ID and bank details, rates, earnings, consultations and payouts.', '/admin-expert/1'],
+      ['59-admin-activity', 'Activity log', 'Every approval, refund, wallet adjustment, payout and settings change, with who did it.', '/admin-activity'],
+    ] },
+];
+
+const main = document.getElementById('sections');
+const ALL = [];
+let n = 0;
+for (const app of APPS) {
+  const sec = document.createElement('section');
+  sec.className = 'app';
+  sec.id = app.id;
+  sec.innerHTML = `<div class="app-head"><div class="eyebrow">${app.eyebrow}</div><h2>${app.title}</h2><p>${app.intro}</p></div>`;
+  for (const kind of ['phone', 'web']) {
+    const sub = document.createElement('div');
+    sub.className = 'print-sub';
+    sub.textContent = kind === 'phone' ? 'On a phone' : 'In a web browser';
+    sec.appendChild(sub);
+    const grid = document.createElement('div');
+    grid.className = `grid ${kind}`;
+    grid.dataset.view = kind;
+    for (const [file, name, desc, path] of app.screens) {
+      const i = kind === 'phone' ? ++n : null;
+      const num = kind === 'phone' ? i : ALL.find((s) => s.file === file).num;
+      const src = `screens/${kind === 'phone' ? 'mobile' : 'web'}/${file}.jpg`;
+      const entry = { file, name, desc, num, kind, src };
+      ALL.push(entry);
+      const fig = document.createElement('figure');
+      const frame = kind === 'phone'
+        ? `<div class="device"><img loading="lazy" src="${src}" alt="${name} screen on a phone" width="440" height="868"></div>`
+        : `<div class="browser"><div class="chrome"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="url">astropower24.com${path}</span></div><img loading="lazy" src="${src}" alt="${name} screen in a web browser" width="1280" height="800"></div>`;
+      fig.innerHTML = `<button class="shot" type="button" aria-label="Open ${name} full size">${frame}</button><figcaption><strong><span class="num">${String(num).padStart(2, '0')}</span>${name}</strong><span>${desc}</span></figcaption>`;
+      fig.querySelector('.shot').addEventListener('click', () => openLb(entry));
+      grid.appendChild(fig);
+    }
+    sec.appendChild(grid);
+  }
+  main.appendChild(sec);
+}
+
+let view = 'phone';
+try { view = localStorage.getItem('ap24-view') || 'phone'; } catch (e) {}
+function setView(v) {
+  view = v;
+  document.querySelectorAll('[data-view]').forEach((g) => { g.hidden = g.dataset.view !== v; });
+  document.querySelectorAll('.seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.set === v)));
+  try { localStorage.setItem('ap24-view', v); } catch (e) {}
+}
+document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => setView(b.dataset.set)));
+setView(view === 'web' ? 'web' : 'phone');
+
+const lb = document.getElementById('lb');
+const lbImg = document.getElementById('lb-img');
+let current = null;
+function list() { return ALL.filter((s) => s.kind === current.kind); }
+function openLb(entry) {
+  current = entry;
+  lbImg.src = entry.src;
+  lbImg.alt = `${entry.name} screen`;
+  document.getElementById('lb-name').textContent = `${String(entry.num).padStart(2, '0')} · ${entry.name}`;
+  document.getElementById('lb-desc').textContent = entry.desc;
+  lb.hidden = false;
+  document.getElementById('lb-close').focus();
+}
+function step(d) { const l = list(); openLb(l[(l.indexOf(current) + d + l.length) % l.length]); }
+document.getElementById('lb-prev').addEventListener('click', () => step(-1));
+document.getElementById('lb-next').addEventListener('click', () => step(1));
+document.getElementById('lb-close').addEventListener('click', () => { lb.hidden = true; });
+lb.addEventListener('click', (e) => { if (e.target === lb || e.target.classList.contains('lb-stage')) lb.hidden = true; });
+document.addEventListener('keydown', (e) => {
+  if (lb.hidden) return;
+  if (e.key === 'Escape') lb.hidden = true;
+  if (e.key === 'ArrowRight') step(1);
+  if (e.key === 'ArrowLeft') step(-1);
+});
+</script>

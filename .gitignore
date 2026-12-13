@@ -1,0 +1,22 @@
+backend/venv/
+backend/.env
+backend/*.db
+backend/uploads/
+__pycache__/
+.pytest_cache/
+app/node_modules/
+app/.expo/
+app/dist/
+app/web-build/
+app/ios/
+app/android/
+.DS_Store
+
+# Local build outputs (large binaries)
+/builds
+app/google-services.json
+**/*service-account*.json
+**/*private*.pem
+
+# Native module build output
+app/modules/ap24-call-service/android/build/

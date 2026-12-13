@@ -1,0 +1,10 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["Ap24CallServiceModule"],
+    "appDelegateSubscribers": ["Ap24CallAppDelegateSubscriber"]
+  },
+  "android": {
+    "modules": ["com.astropower24.callservice.Ap24CallServiceModule"]
+  }
+}

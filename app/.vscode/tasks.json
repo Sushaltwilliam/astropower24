@@ -1,0 +1,55 @@
+{
+  // Run and Debug (F5) uses "Expo: run on device" below. It can also be run alone from
+  // Terminal > Run Task.
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // Builds the development app, installs it on the device you pick, and starts Metro.
+      // The device list appears as a prompt in the task terminal.
+      "label": "Expo: run on device",
+      "type": "shell",
+      "command": "npx expo run:${input:platform} --device",
+      "isBackground": true,
+      "presentation": { "reveal": "always", "panel": "dedicated", "focus": true },
+      "problemMatcher": {
+        "owner": "expo",
+        "pattern": { "regexp": "^__never_matches__$" },
+        "background": {
+          "activesBegin": "Starting Metro Bundler|Planning build",
+          "endsPattern": "Logs for your project will appear below|Waiting on http://localhost:8081"
+        }
+      }
+    },
+    {
+      // Starts Metro only, for when the development app is already installed.
+      "label": "Expo: start Metro",
+      "type": "shell",
+      "command": "npx expo start --dev-client",
+      "isBackground": true,
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": {
+        "owner": "expo",
+        "pattern": { "regexp": "^__never_matches__$" },
+        "background": { "activesBegin": "Starting", "endsPattern": "Waiting on http://localhost:8081|Metro waiting" }
+      }
+    },
+    {
+      // App logs from a connected Android device, including release builds.
+      "label": "Android: app logs (logcat)",
+      "type": "shell",
+      "command": "~/Library/Android/sdk/platform-tools/adb logcat -s ReactNativeJS:V",
+      "isBackground": true,
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "platform",
+      "type": "pickString",
+      "description": "Platform",
+      "options": ["android", "ios"],
+      "default": "android"
+    }
+  ]
+}
